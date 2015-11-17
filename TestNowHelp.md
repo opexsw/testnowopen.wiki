@@ -10,6 +10,7 @@ Below are the primary benefits of TestNow:
  - Automated Infrastructure setup 
  - Run the automated test in parallel 
  - Analytics of the test results 
+
 ### URL Test
 Quick URL test to check browser compatibility of a given URL. 
 No Test Automation needed to run URL test. Built-in screen shots acts as evidence.
