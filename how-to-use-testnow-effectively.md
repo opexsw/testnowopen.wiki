@@ -122,6 +122,6 @@ Also TestNow shows 2 types of reports, individual for each browser instance and 
 If one uses these above tips and tricks into their Automation suite, TestNow will not only be powerful and useful to them but it will be awesome.  
 
 ## :arrow_right: AUTHOR :arrow_left:  
-* Name: __Kaushal Rupani__ :sunglasses:
-* Organization: __[Opex Software](http://opexsoftware.com)__ :star:
+* Name: __Kaushal Rupani__
+* Organization: __[Opex Software](http://opexsoftware.com)__
 * Email: __[kaushal.rupani@opexsoftware.com](mailto:kaushal.rupani@opexsoftware.com)__
