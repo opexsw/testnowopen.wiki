@@ -93,6 +93,9 @@ Lets see if we can get a solution to the above mentioned 3 example problems usin
 2. We can use value of **RUN_INDEX** variable and use it as our locator index to buy different product in every instance of the browser.  
 3. Similar to 2 we can use the value of ** RUN_INDEX** variable and pass it to Select Dropdown method which will in turn select based on dropdown index.
 
+## :arrow_right: UPA - UI Performance Analysis :arrow_left:
+One may also want to see how much time are the pages of the site taking to load, i.e UI Performance Analysis. Well, at TestNow we have a solution for that too. While selecting browsers one can select browser called UPA and submit a job, very similar to submitting a job with any other browser. Once the job is completed user can view a full UPA report. UPA reports can be viewed in a jiffy by clicking on a bubble. For reporting please see the next section.
+
 ## :arrow_right: REPORTING :arrow_left:
 TestNow displays 2 types of reports to users, when I say display, it means, TestNow does create any report of its own, it only displays the reports which are created by the users automation suite. To use the reporting feature of TestNow, it is mandatory that the automation suite has a valid reporting framework and it creates reports in both **__html__** and **__json__** formats.   
 A user has to enter the relative path to its home directory and json format file name while triggering a TestNow job. See image below:  
@@ -104,6 +107,8 @@ There are 2 types of reports displayed via TestNow. Following are 2 types of rep
 This is an html report where you can see what is the result of the automation suite in a particular browser. For example if we execute our suite in 3 browsers, then individual reports shows result for browser respective execution. To view Individual report, we need to click on the browser bubble on our job specific dashboard. Please see the image below:   
  
 ![TestNow Image](https://github.com/opexsw/testnowrubyexample/blob/master/data/TestNow_Screenshot3.png)  
+
+[Note: UPA reports can be seen in a similar way when browser selected is UPA, just a click on the bubble. See image above.]  
 
 ### 2. Consolidated report as a summary for all browser instances :eyes: :eyes:
 Now if one wants to see a summary or a consolidated report of what happened across all browsers, then even for that TestNow has a solution. By clicking the consolidated reports link (refer above image), we can view a summary of the result across all browsers. Please view below image of consolidated report:    
